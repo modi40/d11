@@ -1,0 +1,21 @@
+Compile:
+gcc program.c
+
+Run:
+./a.out
+
+Example:
+Enter number of vertices: 4
+Enter adjacency matrix:
+0 1 4 0
+1 0 2 6
+4 2 0 3
+0 6 3 0
+Enter source vertex: 0
+
+Output:
+Shortest distances from vertex 0:
+0 -> 0 = 0
+0 -> 1 = 1
+0 -> 2 = 3
+0 -> 3 = 6
